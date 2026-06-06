@@ -4,19 +4,20 @@ SQL analysis of BoardGameGeek data exploring ratings, categories, complexity, an
 
 ## Project Overview
 
-This project explores board game data from BoardGameGeek using SQL.
+This project explores board game data from BoardGameGeek using PostgreSQL.
 
 The goal of the analysis is to identify trends in board game ratings, complexity, player counts, publication years, and category performance.
 
 ## Skills Demonstrated
 
-* SQL
-* Joins
-* Aggregations
-* GROUP BY
-* HAVING
-* Common Table Expressions (CTEs)
-* Data Analysis
+- PostgreSQL
+- SQL
+- Joins
+- Aggregations
+- GROUP BY
+- HAVING
+- Common Table Expressions (CTEs)
+- Data Analysis
 
 ## Questions Explored
 
